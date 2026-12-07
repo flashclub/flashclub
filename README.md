@@ -1,7 +1,7 @@
 # Hi, I'm Laughing
 
 ```ts
-const changlu = {
+const laughing = {
   role: "Full-stack & AI Product Engineer",
   stack: ["TypeScript", "React", "Next.js", "Node.js", "Python"],
   building: ["AI-native products", "browser extensions", "developer tools"],
