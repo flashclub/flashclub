@@ -1,4 +1,4 @@
-# Hi, I'm Laughing (梁长路)
+# Hi, I'm Laughing
 
 ```ts
 const laughing = {
